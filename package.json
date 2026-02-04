@@ -1,0 +1,20 @@
+{
+  "name": "d1-rest",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "node init && wrangler dev",
+    "start": "node init && wrangler dev",
+    "cf-typegen": "wrangler types"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.2",
+    "wrangler": "^4.12.0"
+  },
+  "dependencies": {
+    "dotenv": "^8.2.0",
+    "hono": "^4.7.5",
+    "node-fetch": "^3.3.2"
+  }
+}
